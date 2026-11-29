@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://hasnainhaidr.netlify.app/sitemap.xml
